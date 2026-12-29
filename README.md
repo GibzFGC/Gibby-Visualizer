@@ -1,4 +1,5 @@
 # Gibby-Visualizer
+![Alt text](https://github.com/GibzFGC/Gibby-Visualizer/blob/main/screens/001.png?raw=true "Application Screenshot")
 
 > Just a simple Windows Audio Visualizer.
 
