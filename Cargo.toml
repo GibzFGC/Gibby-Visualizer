@@ -1,0 +1,10 @@
+# Cargo.toml
+[package]
+name = "GibbyVisualizer"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+eframe = "0.31"
+wasapi = "0.28"
+rustfft = "6"
