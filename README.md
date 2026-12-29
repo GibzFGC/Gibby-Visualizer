@@ -6,7 +6,7 @@
 
 ## About
 
-Gibby-Visualiser was born from my want to make my Windows desktop work a little more like my Linux desktop widgets. This is one part of that project.
+Gibby-Visualiser was born from my want to make my Windows desktop work a little more like my Linux desktop so I started making small widgets for myself. This is one part of that project.
 
 
 
